@@ -1,13 +1,8 @@
-// Skybound Courier — a make.fun best-flight-game entry (Node 22, standard library only).
+// Dawn Patrol Post entry for best-flight-game-20261219-1200 (Node 22, standard library only).
 // The game is this directory's game/ folder: plain static files a desktop browser loads
-// offline (game/index.html + game/src/main.js, no library, no network request). You fly
-// the mail plane Petrel through eight glowing courier rings over a golden-hour coastal
-// valley — sea, beach, patchwork fields, a river, a harbour town, foothills and snow
-// peaks — then land back on the home runway. Chase and cockpit views, a full HUD
-// (altitude, speed, heading, compass tape, minimap) and lit instruments, all drawn with
-// a hand-rolled Canvas 2D 3D projector; engine sound is synthesized with WebAudio.
-// This program copies game/ and screenshots/ to /output and writes /output/dossier.json
-// with the vendored make.fun library.
+// offline (game/index.html plus its ES module, no library, no network request). This program
+// hands it in: it copies game/ and screenshots/ from beside this file to /output and writes
+// /output/dossier.json, the summary the judge reads, with the vendored make.fun library.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
